@@ -1,0 +1,99 @@
+---
+# Thesis metadata is loaded from thesis-metadata.yml
+# You can override specific values here if needed
+---
+
+# Introduction
+
+The thesis should have an introduction chapter. Other chapters can be named according to the topic. In the end, some summary chapter is needed; see @sec-conclusions for an example.
+
+# Figures and Tables
+
+## Figures
+
+@fig-logo gives an example how to add figures to the document. Remember always to cite the figure in the main text. There are many ways to cite, for example: University of Helsinki has a nice logo (see @fig-logo).
+
+![University of Helsinki flame-logo for Faculty of Science.](UH-logo.png){#fig-logo width=30%}
+
+## Tables
+
+@tbl-results gives an example how to report experimental results. Remember always to cite the table in the main text. There are many ways to cite, for example: The results are as expected (see @tbl-results).
+
+| Koe | 1 | 2 | 3 |
+|-----|---:|---:|---:|
+| $A$ | 2.5 | 4.7 | -11 |
+| $B$ | 8.0 | -3.7 | 12.6 |
+| $A+B$ | 10.5 | 1.0 | 1.6 |
+
+: Experimental results. {#tbl-results}
+
+# Citations
+
+## Citations to literature
+
+References are listed in a separate .bib-file. In this case it is named `bibliography.bib` with the following content:
+
+```bibtex
+@article{einstein,
+    author =       "Albert Einstein",
+    title =        "{Zur Elektrodynamik bewegter K{\"o}rper}. ({German})
+        [{On} the electrodynamics of moving bodies]",
+    journal =      "Annalen der Physik",
+    volume =       "322",
+    number =       "10",
+    pages =        "891--921",
+    year =         "1905",
+    DOI =          "http://dx.doi.org/10.1002/andp.19053221004"
+}
+
+@book{latexcompanion,
+    author    = "Michel Goossens and Frank Mittelbach and Alexander Samarin",
+    title     = "The LaTeX Companion",
+    year      = "1993",
+    publisher = "Addison-Wesley",
+    address   = "Reading, Massachusetts"
+}
+
+@misc{knuthwebsite,
+    author    = "Donald Knuth",
+    title     = "Knuth: Computers and Typesetting",
+    url       = "http://www-cs-faculty.stanford.edu/%7Eknuth/abcde.html"
+}
+```
+
+In the last reference url field the code `%7E` will translate into `~` once clicked in the final pdf.
+
+References are created using the `@` syntax, showing as @einstein. Other examples: @latexcompanion, @knuthwebsite.
+
+Citations should be arranged in alphabetical order by author, using the default style.
+
+## Crossreferences
+
+The Appendix on page ... contains a code example.
+
+# From qmd to pdf
+
+In the terminal, run `quarto render filename.qmd` to generate the PDF. Quarto will use Typst as the PDF engine.
+
+# Conclusions {#sec-conclusions}
+
+It is good to conclude with some insightful discussion.
+
+{{< pagebreak >}}
+
+```{=typst}
+#heading("Bibliography", numbering: none, outlined: true)
+#bibliography("bibliography.bib", title: none)
+```
+
+{{< pagebreak >}}
+
+# Appendix A: Code example {#sec-code .appendix .unnumbered}
+
+Program code can be added as appendix:
+
+```bash
+#!/bin/bash
+text="Hello World!"
+echo $text
+```

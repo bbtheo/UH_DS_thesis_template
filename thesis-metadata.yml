@@ -1,0 +1,52 @@
+# Thesis Metadata Configuration
+# Edit this file to customize your thesis details
+
+# Basic information
+title: "Template for Master's thesis"
+author: "Firstname Lastname"
+date: today
+
+# Language: "en" (English), "fi" (Finnish), or "sv" (Swedish)
+thesis-lang: "en"
+
+# Set to true for double-sided printing (recommended for final submission)
+twoside: true
+
+# Supervisors (add/remove as needed)
+supervisors:
+  - "Professor X"
+
+# Examiners (add/remove as needed)
+examiners:
+  - "Professor A"
+  - "Dr. B"
+
+# Keywords for the abstract page
+keywords:
+  - layout
+  - summary
+  - list of references
+
+# ACM Computing Classification System (CCS) classification
+# Use right arrow to show path from root to leaf nodes
+# Use **bold** for high importance, *italics* for intermediate
+classification: |
+  General and reference -> Document types -> Surveys and overviews
+  Applied computing -> Document management and text processing -> Document management -> Text editing
+
+# Abstract text (required)
+abstract: |
+  Summary of the main contents of the work: topic, methodology and results.
+
+  Topics are classified according to the ACM Computing Classification System (CCS): see the classification field above. A small set of paths (1-3) should be used, starting from any top nodes referred to by the root term CCS leading to the leaf nodes. The elements in the path are separated by right arrow, and emphasis of each element individually can be indicated by the use of bold face for high importance or italics for intermediate level. The combination of individual boldface terms may give the reader additional insight.
+
+# Where the thesis will be deposited (optional)
+depositeplace: ""
+
+# Any additional information (optional)
+additionalinformation: ""
+
+# Optional quote page (uncomment to enable)
+# quoting:
+#   text: "Bachelor's degrees make pretty good placemats if you get them laminated."
+#   author: "Jeph Jacques"

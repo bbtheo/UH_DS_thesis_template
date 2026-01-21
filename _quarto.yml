@@ -1,0 +1,10 @@
+project:
+  type: default
+  output-dir: output
+
+# Include thesis metadata from external file
+metadata-file: thesis-metadata.yml
+
+format:
+  typst:
+    template: UH_DS_MSc.typ
