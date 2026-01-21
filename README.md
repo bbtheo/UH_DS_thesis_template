@@ -299,8 +299,8 @@ https://github.com/bbtheo/UH_DS_thesis_template
 
 ## License
 
-This template is provided for academic use at the University of Helsinki.
+Creative Commons CC BY 4.0
 
 ## Acknowledgments
 
-Based on the official University of Helsinki thesis guidelines for the Master's Programme in Data Science.
+Based on the official University of Helsinki thesis guidelines for the Master's Programme in Data Science, made by Jussi Kangasharju and Pirjo Moen.
